@@ -8,10 +8,10 @@ On a debian-based system, the following will install all dependencies:
 
 ```
 sudo apt-get install \ 
-     build-essential gfortran f2c libpng12-dev libjpeg62-dev \ 
-	 liblapack-dev libblas-dev libatlas-base-dev libreadline6-dev \
-	 libx11-dev texinfo texlive texlive-latex-extra \
-	 tcl8.5-dev tk8.5-dev libcairo2-dev libxt-dev libxt6 ttf-inconsolata
+  build-essential gfortran f2c libpng12-dev libjpeg62-dev \ 
+  liblapack-dev libblas-dev libatlas-base-dev libreadline6-dev \
+  libx11-dev texinfo texlive texlive-latex-extra \
+  tcl8.5-dev tk8.5-dev libcairo2-dev libxt-dev libxt6 ttf-inconsolata
 ```
 
 (Note that some of these might not be strictly needed)
