@@ -5,7 +5,7 @@ For debian-based GNU/Linux systems, installing 'build-essential'
 of the GNU C/C++ compiler and all necessary software.
 
 For Windows, the user will have to install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). 
-See also [the windows toolset](http://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset)
+See also the [Windows toolset](http://cran.r-project.org/doc/manuals/R-admin.html#The-Windows-toolset)
 section in the R installation and administration reference documentation.
 
 Mac users will have to install XCode (free from Apple App Store) to get gcc and g++ compilers. 
