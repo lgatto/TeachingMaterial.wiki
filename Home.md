@@ -1,6 +1,6 @@
 The **TeachingMaterial** is a general resource for the material offered in the repo. It describes background information that is not unique to any module. 
 
 Currently under construction
-- R installation
+- [R installation](R-installation)
 - R package development
 - R installation for C and C++ development 
