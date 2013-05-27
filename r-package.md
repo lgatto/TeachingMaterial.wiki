@@ -1,3 +1,3 @@
 TODO
-Needed: LaTeX + extra packages, compiler
-On windows: Rtools
+- Needed: R, LaTeX + extra packages, optinally compiler (see [C/C++ page](r-ccpp))
+- On windows: Rtools
