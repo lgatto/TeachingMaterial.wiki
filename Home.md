@@ -3,4 +3,4 @@ The **TeachingMaterial** is a general resource for the material offered in the r
 Currently under construction
 - [R installation](wiki/R-installation)
 - [R package development](wiki/R-package)
-- [R installation for C and C++ development](wiki/R-C-C--)
+- [R installation for C and C++ development](wiki/R-c-cpp)
