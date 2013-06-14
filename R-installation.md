@@ -34,10 +34,10 @@ tar xjf $rtgz
 cd $rsrc
 ```
 
-Then, the following 'configure' and 'make' command will install 'R' in the default location, 
-i.e '/usr/local/bin', '/usr/local/lib', ... which can be changes with './configure --prefix=/path/to/R/'
+Then, the following `configure` and `make` command will install R in the default location, 
+i.e `/usr/local/bin`, `/usr/local/lib`, ... which can be changes with `./configure --prefix=/path/to/R/`.
 
-``` 
+``` sh
 ./configure --with-jpeglib --with-libpng --with-lapack --with-blas --with-tcltk --with-recommended-packages --enable-R-profiling --enable-memory-profiling --with-cairo  --enable-R-shlib  --enable-R-static-lib
 make
 make check-devel
@@ -45,7 +45,7 @@ make dvi pdf info
 sudo make install
 sudo make install-dvi install-pdf install-info
 ```
-More details can be found with './configure --help' and the 
+More details can be found with `./configure --help` and the 
 [R Installation and Administration](http://cran.us.r-project.org/doc/manuals/R-admin.html) manual.
 
 
