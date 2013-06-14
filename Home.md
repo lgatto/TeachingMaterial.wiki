@@ -1,6 +1,6 @@
-The **TeachingMaterial** is a general resource for the material offered in the repo. It describes background information that is not unique to any module. 
+The **TeachingMaterial** wiki is a general resource for the material offered in the [repsitory](https://github.com/lgatto/TeachingMaterial). It describes background information that is not specific to any module. 
 
-See respective page (under construction) for information about 
+More information and links about
 - [R installation](wiki/R-installation)
 - [R package development](wiki/R-package)
 - [R installation for C and C++ development](wiki/R-and-C-code)
