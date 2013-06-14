@@ -1,6 +1,8 @@
 ## Binary installation
 
-R installation is straightforward. Binaries are available for the respective operating systems. Several GNU/Linux systems provide packages for R and R packages; it is even possible to add specific CRAN apt sources for [debian](http://cran.r-project.org/bin/linux/debian/) and [ubuntu](http://cran.r-project.org/bin/linux/ubuntu/).
+The authoritative source is [R Installation and Administration manual](http://cran.r-project.org/doc/manuals/r-release/R-admin.html).
+
+R installation is straightforward. Binaries [are available](http://www.r-project.org/) for the respective operating systems. Several GNU/Linux systems provide packages for R and its packages; it is even possible to add specific CRAN apt sources for [debian](http://cran.r-project.org/bin/linux/debian/) and [ubuntu](http://cran.r-project.org/bin/linux/ubuntu/).
 
 ## Installing from source
 
@@ -19,7 +21,7 @@ sudo apt-get install \
 The latest sources can be downloaded from [ftp://ftp.stat.math.ethz.ch/Software/R](ftp://ftp.stat.math.ethz.ch/Software/R). 
 To automate installation, one could 
 
-```
+``` sh
 ## getting the latest R-devel src
 rtgz=R-patched.tar.bz2
 rsrc=R-patched
