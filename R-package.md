@@ -9,4 +9,4 @@ These dependencies will most likely be handled by the OS package manager when us
 If C/C++ code is to be included in the package, a compiler is needed. 
 See the dedicated [C/C++ page](https://github.com/lgatto/TeachingMaterial/wiki/R-and-C-code) page for details.
 
-On windows, [Rtools](http://cran.r-project.org/bin/windows/Rtools/), which includes the above, must be installed. 
+On Windows, [Rtools](http://cran.r-project.org/bin/windows/Rtools/), which includes the above, must be installed. 
