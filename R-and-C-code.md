@@ -1,7 +1,7 @@
 ## Requirements for C and C++ code in R.
 
-For debian-based GNU/Linux systems, installing 'build-essential' 
-(and possibly 'gfortran' and/or 'f2c') should guarantee installation 
+For debian-based GNU/Linux systems, installing `build-essential` 
+(and possibly `gfortran` and/or `f2c`) should guarantee installation 
 of the GNU C/C++ compiler and all necessary software.
 
 For Windows, the user will have to install [Rtools](http://cran.r-project.org/bin/windows/Rtools/). 
