@@ -1,5 +1,10 @@
 ## Repository aggregation using `git-subtree`
 
+### Add a repository to TM
+
+``` sh
+git subtree add -P _S4-tutorial git@github.com:lgatto/S4-tutorial.git master
+```
 
 ### Installation
 
