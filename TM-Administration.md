@@ -2,8 +2,29 @@
 
 ### Add a repository to TM
 
+To add the master branch from the `lgatto`'s `new-material` github repository:
+
 ``` sh
-git subtree add -P _S4-tutorial git@github.com:lgatto/S4-tutorial.git master
+git subtree add -P _new-material git@github.com:lgatto/new-material.git master
+```
+
+### Pull latest changes from `new-repository`
+
+New changes pushed to `new-repository` are not automatically propagated to `TeachingMaterial`. This has to be performed manually from TM:
+
+``` sh
+git subtree pull -P _new-repository https://github.com/lgatto/new-material.git master
+```
+
+To update all the subtrees in `TeachingMaterial`, one can use 
+
+``` sh
+  for i in $( ls -d  _* ); 
+  do 
+      g=`echo $i | sed -e 's/_/https:\/\/github.com\/lgatto\//' -`; 
+      g=$g.git; 
+      git subtree pull -P $i $g master ; 
+  done
 ```
 
 ### Installation
