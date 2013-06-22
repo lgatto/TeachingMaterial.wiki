@@ -7,4 +7,4 @@ More information and links about
 
 To link to this page, you can use [http://is.gd/Rinstall](http://is.gd/Rinstall).
 
-- (`TeachingMaterial` administration](https://github.com/lgatto/TeachingMaterial/wiki/TM-Administration]
+- [`TeachingMaterial` administration](https://github.com/lgatto/TeachingMaterial/wiki/TM-Administration)
