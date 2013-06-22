@@ -6,3 +6,5 @@ More information and links about
 - [R installation for C and C++ development](wiki/R-and-C-code)
 
 To link to this page, you can use [http://is.gd/Rinstall](http://is.gd/Rinstall).
+
+- (`TeachingMaterial` administration](https://github.com/lgatto/TeachingMaterial/wiki/TM-Administration]
