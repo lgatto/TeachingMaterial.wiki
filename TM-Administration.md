@@ -26,6 +26,7 @@ To update all the subtrees in `TeachingMaterial`, one can use
       git subtree pull -P $i $g master ; 
   done
 ```
+Any pulled modifications must be explicitly pushed to master.
 
 ### Installation
 
