@@ -10,10 +10,10 @@ git subtree add -P _new-material git@github.com:lgatto/new-material.git master
 
 ### Pull latest changes from `new-repository`
 
-New changes pushed to `new-repository` are not automatically propagated to `TeachingMaterial`. This has to be performed manually from TM:
+New changes pushed to `new-material` are not automatically propagated to `TeachingMaterial`. This has to be performed manually from TM:
 
 ``` sh
-git subtree pull -P _new-repository https://github.com/lgatto/new-material.git master
+git subtree pull -P _new-material https://github.com/lgatto/new-material.git master
 ```
 
 To update all the subtrees in `TeachingMaterial`, one can use 
