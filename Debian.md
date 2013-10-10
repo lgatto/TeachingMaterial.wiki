@@ -1,0 +1,4 @@
+
+To get access to the latest verion of `R` (and packages) using `apt-get`, one needs to add a new software repository to `/etc/apt/sources.list.d`, update the available source lists and proceed with installation. 
+
+See [here](http://superuser.com/questions/237247/how-do-i-add-a-apt-get-repository-without-editing-etc-apt-sources-list). [here](https://help.ubuntu.com/community/Repositories/CommandLine) or [here](http://askubuntu.com/questions/197564/how-do-i-add-a-line-to-my-etc-apt-sources-list) to add such a new software repository and the [DEBIAN PACKAGES OF R SOFTWARE](http://cran.r-project.org/bin/linux/debian/) for the URL of that repo and details about the debian R packages.
