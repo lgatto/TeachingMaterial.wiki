@@ -5,6 +5,8 @@ More information and links about
 - [R package development](wiki/R-package)
 - [R installation for C and C++ development](wiki/R-and-C-code)
 
+- [Installing the latest R from debian/ubuntu with `apt-get`](wiki/debian) 
+
 To link to this page, you can use [http://is.gd/Rinstall](http://is.gd/Rinstall).
 
 - [`TeachingMaterial` administration](https://github.com/lgatto/TeachingMaterial/wiki/TM-Administration)
