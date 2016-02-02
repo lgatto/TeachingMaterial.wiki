@@ -35,3 +35,5 @@ Any pulled modifications must be explicitly pushed to master.
 ### Reference
 
 See the https://github.com/git/git/blob/master/contrib/subtree/ repo for details and in particular the [git-subtree.txt](https://github.com/git/git/blob/master/contrib/subtree/git-subtree.txt) file.
+
+Another useful reference: [Working with submodules](https://github.com/blog/2104-working-with-submodules).
